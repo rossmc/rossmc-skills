@@ -7,13 +7,9 @@ description: Orchestrate subagents when a task splits into independent pieces, o
 
 Plan the split, delegate the units, then integrate and verify yourself. Delegation buys wall-clock time, which needs two or more units where neither needs the other's output, and a lean main context, which needs only one noisy unit.
 
-## Split or solo
+## One noisy unit
 
-**Split** a change mirrored across entities, modules or specs, bulk edits on one pattern, research or search across several subsystems, review along several dimensions, and independent verification runs.
-
-**One noisy unit** earns an agent when it returns far less than it reads: thirty files in, a path list out. If it must return most of what it read, do it yourself.
-
-**Solo** when the task is a couple of files, each step needs the previous result, the unit needs conversation context too expensive to restate, or the user wants your own answer or judgement.
+A single unit earns an agent when it returns far less than it reads: thirty files in, a path list out. If it must return most of what it read, do it yourself.
 
 ## Model
 
